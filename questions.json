@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Who is Right?<br>Lily is saying that the rule of pattern 10, 20, 30, 40 is +10.<br>And Catherine is saying that the rule of pattern 10, 20, 30, 40 is +20.",
+    "options": ["Lily", "Catherine", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Who is Right?<br>Oliver is saying that the rule of pattern 1,000, 900, 800 is –100.<br>And Henry is saying that the rule is -200.",
+    "options": ["Oliver", "Henry", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What are the next numbers in the following pattern?<br>33, 30, 27, __, __",
+    "options": ["26, 25", "25, 22", "24, 21", "23, 20"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "State true and false to the following statement.<br>“2, 5, 8, 11 is an addition pattern with rule +3.”",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Choose the best option for missing numbers:<br>3, 6, 9, 12, __, __",
+    "options": ["14, 16", "15, 18", "13, 14", "16, 17"],
+    "correct": 1
+  }
+]
